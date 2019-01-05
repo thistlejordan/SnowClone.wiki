@@ -1,12 +1,14 @@
 ## Snowmancer (Mei clone): 
-* Primary (E): places ice wall on the ground for X seconds.
-* Secondary (Shift): Ice Block freezes you in place, but makes you immune to damage for X seconds. 
-* Ultimate (Q): Unlimited snowball ammo for X seconds
+* Primary (E): Place an ice wall on the ground for X seconds.
+* Secondary (Shift): Freeze in place becoming immune to damage for X seconds. 
+* Ultimate (Q): Unlimited snowballs for X seconds
 
 ## Tank (larger stature/hitbox): 
--Right-click: Has large toboggan attached to their left arm that can be used as a shield that covers themselves in front of them 
--Passive: throws snowballs slightly faster and with less arc 
--Ultimate: slides forward on their toboggan for X feet (straight line, limited veering control with A and D keys). Enemies hit while sliding are knocked to the side and stunned for Y seconds.
+* Passive: Fire snowballs slightly faster and straighter.
+* Right-Click: Use a large toboggan as cover from enemy fire.
+* Primary (E): 
+* Secondary (Shift): 
+* Ultimate (Q): Slide forward X feet on a toboggan, knocking enemies down and stunning them. (straight line, limited veering control with A and D keys). Enemies hit while sliding are knocked to the side and stunned for Y seconds.
 
 ## Assassin: 
 -E: Next snowball thrown within X seconds scatters into Y different snowballs on impact perpendicular to the surface that is struck 
