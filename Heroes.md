@@ -1,5 +1,6 @@
 ## Snowmancer (Mei clone): 
 Primary (E): places ice wall on the ground for X seconds.
+
 Secondary (Shift): Ice Block freezes you in place, but makes you immune to damage for X seconds. 
 Ultimate (Q): Unlimited snowball ammo for X seconds
 
